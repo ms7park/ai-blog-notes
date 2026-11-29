@@ -1292,6 +1292,7 @@ def match_blog_theme(keyword, news_title=""):
                         "theme_name": theme_info["name"],
                         "category": theme_info["category"],
                         "matched_keyword": ck,
+                        "keywords": theme_info.get("keywords", []),
                         "lead": theme_info["lead"],
                         "p1_title": theme_info["p1_title"],
                         "p1_desc": theme_info["p1_desc"],
@@ -1307,6 +1308,7 @@ def match_blog_theme(keyword, news_title=""):
                         "theme_name": theme_info["name"],
                         "category": theme_info["category"],
                         "matched_keyword": ck,
+                        "keywords": theme_info.get("keywords", []),
                         "lead": theme_info["lead"],
                         "p1_title": theme_info["p1_title"],
                         "p1_desc": theme_info["p1_desc"],
@@ -1662,13 +1664,8 @@ def create_post(post_id, date_str, weekday_str, trend, theme_info=None, post_num
             dedup_tags.append(clean_tag)
     tags_line = " ".join(f"#{tg}" for tg in dedup_tags)
 
-    # 사전 교정·검증된 전문 원고(NAVER_TOPIC_ARTICLES)가 존재할 경우 우선 사용 (기계적인 상투구 원천 차단)
+    # 사전 교정·검증된 전문 원고(NAVER_TOPIC_ARTICLES)와 직접 부합하는 키워드인 경우 우선 사용
     verified_art = find_naver_topic_article(kw)
-    if not verified_art and theme_info:
-        for tk, tv in NAVER_TOPIC_ARTICLES.items():
-            if any(k in tk or tk in k for k in theme_info["keywords"][:6]):
-                verified_art = tv
-                break
 
     if verified_art:
         title = verified_art["title"]
