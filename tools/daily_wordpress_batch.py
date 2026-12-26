@@ -2277,6 +2277,16 @@ AI는 언어를 그럴듯하게 조합하는 모델이므로, 존재하지 않�
     }
 ]
 
+# 2026 확충 워드프레스 코너스톤 원고 풀(28개 신규 주제, seq 32~59) 자동 병합
+_WP_TOOLS_DIR = os.path.dirname(os.path.abspath(__file__))
+if _WP_TOOLS_DIR not in sys.path:
+    sys.path.insert(0, _WP_TOOLS_DIR)
+try:
+    from expanded_article_pools import EXPANDED_WP_ARTICLES
+    WP_ARTICLES.extend(EXPANDED_WP_ARTICLES)
+except Exception:
+    pass
+
 def format_wp_markdown(date_str, weekday_str, item):
     refs_md = "\n".join([f"- [{name}]({url})" for name, url in item["official_refs"]])
     clean_sections = (
@@ -3814,17 +3824,32 @@ WP_THEMES = {
     }
 }
 
+BLOCKED_WP_NOISE = {
+    "탄핵", "여권", "야당", "여당", "집회", "트럼프", "수출통제", "대통령", "국회", "의원",
+    "해킹", "수사", "구속", "체포", "기소", "재판", "특검", "검찰", "경찰", "논란", "해명",
+    "눈사태", "강추위", "한파", "폭설", "화재", "참사", "사고", "사망", "별세", "폭행", "살인",
+    "감독", "선수", "배구", "축구", "야구", "농구", "열애", "이혼", "갑질", "근황", "전쟁", "미사일"
+}
+
 def match_wp_theme(keyword, news_title=""):
-    kw_low = keyword.lower().strip()
-    target = f"{kw_low} {news_title.lower()}"
+    kw = keyword.strip()
+    if not kw:
+        return None
+    if kw.startswith(("…", "...", "“", "\"", "'", "[")) or any(ch in kw for ch in ("!", "?", ",", "…")):
+        return None
+    if re.search(r'(?<![a-z])vs(?![a-z])', kw.lower()) or " 대 " in kw:
+        return None
+    if any(b in f"{kw} {news_title}" for b in BLOCKED_WP_NOISE):
+        return None
+    kw_low = kw.lower()
     for t_key, t_info in WP_THEMES.items():
         for k in t_info["keywords"]:
             k_low = k.lower().strip()
             if re.match(r'^[a-z0-9\s]+$', k_low):
-                if re.search(r'(?<![a-z0-9])' + re.escape(k_low) + r'(?![a-z0-9])', target):
+                if re.search(r'(?<![a-z0-9])' + re.escape(k_low) + r'(?![a-z0-9])', kw_low):
                     return {"theme_key": t_key, "category": t_info["category"], "refs": t_info["refs"]}
             else:
-                if k_low in target:
+                if k_low in kw_low:
                     return {"theme_key": t_key, "category": t_info["category"], "refs": t_info["refs"]}
     return None
 
@@ -3951,17 +3976,15 @@ def fetch_trending_keywords_for_wp():
 
 def create_wp_item_from_trend(trend, seq, theme_info=None):
     kw = trend["keyword"].strip()
-    news = trend.get("news_title", "")
-    rank = trend.get("rank", seq)
 
-    # [품질 보장 개편] 껍데기 템플릿 사용을 차단하고, 검증된 코너스톤 전문 풀에서 원고 연계
+    # [품질 보장 개편] 껍데기 템플릿 및 무관한 해시 매칭 차단: 실제 코너스톤 원고와 직접 부합할 때만 연계
     wp_match = None
     for w in WP_ARTICLES:
-        if w["focus_keyphrase"] in kw or kw in w["focus_keyphrase"] or w["topic"] in kw or kw in w["topic"]:
+        if len(kw) >= 2 and (w["focus_keyphrase"] in kw or kw in w["focus_keyphrase"] or w["topic"] in kw or kw in w["topic"]):
             wp_match = w
             break
-    if not wp_match and WP_ARTICLES:
-        wp_match = WP_ARTICLES[abs(hash(kw)) % len(WP_ARTICLES)]
+    if not wp_match:
+        return None
 
     item = wp_match.copy()
     item["seq"] = seq
@@ -4015,6 +4038,8 @@ def fetch_daily_wp_articles(today_str, force=False, target_count=None):
             continue
 
         item = create_wp_item_from_trend(t, len(selected_items) + 1, theme_info=theme_info)
+        if not item:
+            continue
         p_title = item["final_title"]
         if p_title in existing_titles or p_title in selected_titles:
             continue

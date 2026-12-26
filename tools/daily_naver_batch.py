@@ -32,13 +32,13 @@ BLOG_THEMES = {
         "name": "노후 자산관리 & 연금·절세",
         "category": "경제 / 시사 / 노후 자산관리",
         "keywords": [
-            "국민연금", "기초연금", "퇴직연금", "주택연금", "개인연금", "연금", "irp", "isa", "노후자금",
-            "절세", "세금", "세액공제", "상속세", "증여세", "양도세", "취득세", "재산세", "종부세", "건보료", "건강보험료", "연말정산", "환급",
-            "금리", "예금", "적금", "특판", "파킹통장", "은행", "시중은행", "저축은행", "이자", "대출",
-            "주식", "증시", "코스피", "코스닥", "배당", "배당주", "삼성전자", "삼전", "하이닉스", "삼전닉스", "반도체", "엔비디아", "etf", "펀드", "채권", "국채", "동전주", "테마주", "우량주",
-            "금시세", "골드바", "골드", "안전자산", "환율", "달러", "엔화",
-            "부동산", "청약", "아파트", "분양", "전세", "월세", "임대", "상가", "경매", "공시지가", "재건축", "재개발",
-            "지원금", "보조금", "수당", "기부", "고향사랑", "상속", "유언", "성년후견", "농지연금", "고용지원금"
+            "국민연금", "기초연금", "퇴직연금", "주택연금", "개인연금", "농지연금", "유족연금", "분할연금", "3층 연금", "연금", "irp", "isa", "노후자금",
+            "절세", "세금", "세액공제", "상속세", "증여세", "양도소득세", "양도세", "취득세", "재산세", "종부세", "건보료", "건강보험료", "연말정산", "환급", "안심상속", "유언장", "유언대용신탁",
+            "예금금리", "정기예금", "예금자보호", "적금", "특판", "파킹통장", "비과세 종합저축", "휴면예금", "숨은보험금", "카드포인트",
+            "배당주", "배당 etf", "월배당", "주식투자", "코스피", "코스닥", "삼성전자", "우량주", "etf", "채권", "국채",
+            "금시세", "골드바", "안전자산", "환율",
+            "일시적 2주택", "청약", "공시지가", "재건축", "재개발", "전세사기",
+            "근로장려금", "자녀장려금", "에너지캐시백", "에너지바우처", "지원금", "보조금", "고향사랑", "고정비", "노후 생활비", "자동차세"
         ],
         "lead": "은퇴 후 가장 중요한 것은 일확천금을 좇는 무리한 투자가 아니라, 매달 꾸준히 통장에 입금되는 안정적인 현금 흐름과 평생 모은 소중한 원금을 든든히 지키는 자산 관리입니다.",
         "p1_title": "변동성 높은 금융 시장과 은퇴자의 자산 리스크",
@@ -52,14 +52,14 @@ BLOG_THEMES = {
         "name": "시니어 건강 & 웰빙",
         "category": "건강 / 웰빙 / 시니어 헬스케어",
         "keywords": [
-            "건강", "병원", "의사", "약국", "치료", "수술", "요양", "간병", "실비", "보험",
-            "혈당", "당뇨", "고혈압", "혈압", "고지혈증", "콜레스테롤", "심장", "뇌졸중", "뇌경색", "혈관",
-            "관절", "무릎", "연골", "디스크", "허리", "척추", "오십견", "관절염", "통증", "정형외과",
-            "치아", "임플란트", "틀니", "치과", "스케일링",
-            "눈", "안과", "백내장", "녹내장", "황반변성", "노안", "시력",
-            "영양제", "비타민", "오메가", "단백질", "유산균", "보충제", "건기식", "식단", "다이어트",
-            "수면", "불면증", "우울증", "치매", "기억력", "인지장애", "대상포진", "갱년기", "노화",
-            "건강검진", "암검진", "국가검진", "내시경", "감기", "독감", "백신", "예방접종", "골다공증", "골밀도", "보청기"
+            "건강보험", "실손보험", "실비보험", "장기요양보험", "본인부담상한제", "요양병원", "간병비",
+            "혈당", "당뇨", "고혈압", "혈압", "고지혈증", "콜레스테롤", "심혈관", "뇌졸중", "뇌경색",
+            "관절", "무릎", "인공관절", "연골", "디스크", "척추", "오십견", "관절염", "근감소증", "단백질 식단",
+            "치아", "임플란트", "틀니", "치과", "스케일링", "치주질환",
+            "눈건강", "안구건조", "안과", "백내장", "녹내장", "황반변성", "노안", "시력",
+            "영양제", "비타민", "오메가3", "유산균", "건기식",
+            "불면증", "멜라토닌", "숙면", "우울증", "치매", "치매안심센터", "기억력", "인지장애", "대상포진", "폐렴구균", "갱년기",
+            "건강검진", "암검진", "국가검진", "내시경", "독감", "예방접종", "골다공증", "골밀도", "보청기", "난청"
         ],
         "lead": "통장에 수억 원의 잔고가 있어도 내 몸이 아프면 아무 소용이 없습니다. 5060 인생 2막에서 가장 값지고 든든한 1등 자산은 바로 '건강한 몸과 맑은 정신'입니다.",
         "p1_title": "나이 들수록 조용히 찾아오는 만성질환의 위험성",
@@ -73,10 +73,10 @@ BLOG_THEMES = {
         "name": "품미인생 & 맛있는 일상",
         "category": "일상 / 맛집 / 푸드 & 라이프",
         "keywords": [
-            "맛집", "식당", "음식", "요리", "레시피", "집밥", "반찬", "밥상",
-            "김치", "김장", "배추", "절임배추", "고춧가루", "양념", "마늘", "양파", "제철", "보양식",
-            "고기", "한우", "삼겹살", "생선", "해산물", "과일", "사과", "배", "감", "쌀", "농협", "하나로마트", "로컬푸드", "전통시장", "오일장",
-            "카페", "커피", "베이커리", "빵", "전통차", "와인", "전통주", "막걸리"
+            "맛집", "노포", "요리", "레시피", "집밥", "밑반찬", "밥상",
+            "김치", "김장", "배추", "절임배추", "고춧가루", "제철", "보양식",
+            "한우", "삼겹살", "해산물", "제철과일", "나주배", "단감", "곶감", "햅쌀", "농협", "하나로마트", "로컬푸드", "전통시장", "오일장",
+            "베이커리", "전통차", "전통주", "막걸리"
         ],
         "lead": "좋은 계절에 사랑하는 가족, 소중한 이웃과 함께 맛있는 밥상을 나누는 것, 그것이야말로 품미인생(品味人生)이 추구하는 노후의 가장 크고 진솔한 행복입니다.",
         "p1_title": "제철 식재료가 주는 보약 같은 자연의 맛",
@@ -90,9 +90,9 @@ BLOG_THEMES = {
         "name": "시니어 취미 & 스포츠·여행",
         "category": "취미 / 스포츠 / 시니어 라이프",
         "keywords": [
-            "골프", "파크골프", "당구", "탁구", "배드민턴", "테니스", "수영", "걷기", "만보", "트레킹", "등산", "단풍", "캠핑", "차박", "낚시",
-            "여행", "국내여행", "기차여행", "ktx", "온천", "힐링", "휴양", "숙소", "호텔", "리조트", "펜션", "축제", "페스티벌",
-            "취미", "사진", "카메라", "가드닝", "화초", "텃밭", "원예", "분재", "음악", "악기", "기타", "색소폰", "노래", "트로트"
+            "골프", "파크골프", "당구", "탁구", "배드민턴", "테니스", "수영", "걷기", "만보", "트레킹", "등산", "무장애", "탐방로", "둘레길", "단풍", "캠핑", "차박", "낚시",
+            "국내여행", "기차여행", "온천여행", "해외여행", "패키지여행", "경로우대", "ktx", "온천", "힐링", "휴양림",
+            "취미", "풍경사진", "카메라", "가드닝", "화초", "텃밭", "원예", "분재", "악기", "색소폰"
         ],
         "lead": "은퇴 후 길어진 여유 시간, 땀 흘리며 몰입할 수 있는 운동이나 가슴 뛰는 취미 하나는 노후의 무료함을 없애고 새로운 활력을 불어넣는 최고의 친구입니다.",
         "p1_title": "몸에 무리 없는 저강도·고효율 힐링 레저의 매력",
@@ -107,12 +107,12 @@ BLOG_THEMES = {
         "category": "커리어 / 인생 2막 / 사회공헌",
         "keywords": [
             "은퇴", "퇴직", "정년", "명퇴", "인생2막", "5060", "신중년", "시니어", "노후",
-            "일자리", "재취업", "알바", "공공근로", "사회공헌", "노인일자리", "시니어클럽",
-            "부업", "블로그", "온라인", "지식창업", "수익화", "자소서", "보고서", "생산성",
-            "택시", "개인택시", "운전", "모빌리티", "화물", "배달",
-            "자격증", "국가자격증", "조경", "손해평가사", "사회복지사", "경비지도사", "주택관리사",
-            "창업", "소자본", "무인매장", "귀농", "귀촌", "전원생활",
-            "스마트폰", "갤럭시", "아이폰", "폴더블", "디지털", "ai", "chatgpt", "키오스크", "유튜브"
+            "일자리", "재취업", "시니어알바", "공공근로", "사회공헌", "노인일자리", "시니어클럽", "국민내일배움카드",
+            "부업", "블로그", "지식창업", "수익화", "자소서", "보고서",
+            "개인택시", "운전면허", "고령운전자",
+            "자격증", "국가자격증", "조경기능사", "손해평가사", "사회복지사", "경비지도사", "주택관리사",
+            "귀농", "귀촌", "전원생활",
+            "스마트폰", "디지털 배움터", "키오스크", "보이스피싱", "chatgpt", "챗gpt", "생성형 ai", "ai 활용", "인공지능"
         ],
         "lead": "평생의 직장을 떠났다고 해서 나의 사회적 가치까지 사라지는 것은 아닙니다. 30~40년간 축적된 경륜과 지혜는 인생 2막에서 새로운 꽃을 피울 준비가 되어 있습니다.",
         "p1_title": "수입보다 보람과 활력을 찾는 신중년의 사회 참여",
@@ -126,9 +126,9 @@ BLOG_THEMES = {
         "name": "스마트 라이프 & 제품·자동차",
         "category": "IT / 테크 / 자동차 & 스마트 소비",
         "keywords": [
-            "노트북", "태블릿", "아이패드", "갤럭시탭", "가전", "로봇청소기", "스마트워치", "워치", "이어폰",
-            "자동차", "전기차", "하이브리드", "연비", "유지비", "보조금", "중고차", "신차",
-            "절약", "생활비", "가성비", "소비", "알뜰폰", "요금제", "관리비", "캐시백", "할인", "쿠폰"
+            "노트북", "태블릿", "아이패드", "갤럭시탭", "로봇청소기", "스마트워치",
+            "전기차", "하이브리드", "연비", "유지비", "중고차",
+            "생활비 절약", "알뜰폰", "요금제", "통신비", "관리비", "에너지캐시백"
         ],
         "lead": "스마트한 정보력 하나가 한 달 생활비를 수십만 원 아껴주고 일상의 편의성을 10배 높여줍니다. 가성비 제품 비교와 유지비 절약은 현명한 자산 관리의 첫걸음입니다.",
         "p1_title": "스펙과 가격 거품을 걷어내는 가성비 비교의 원칙",
@@ -234,6 +234,10 @@ FORBIDDEN_BOILERPLATE_PATTERNS = [
     "단편적인 소문이나 자극적인 헤드라인 대신",
     "자극적인 요약 정보나 주변의 소문에 의존하기보다",
     "대중의 높은 관심 속에서 꼭 짚어봐야 할 3가지 관전 포인트",
+    "연령 및 자격 요건 충족 시",
+    "비과세·감면·우대 조건 확인",
+    "1:1 맞춤 모의계산 진행",
+    "공식 누리집 최신 공고 대조",
 ]
 
 def verify_naver_blog_post(title, keyword, md_content, theme_info=None):
@@ -1259,26 +1263,53 @@ AI는 내 생각을 대신해 주는 도구가 아니라, 내 생각을 10배 �
     }
 }
 
+# 2026 확충 전문 원고 풀(28개 신규 주제) 자동 병합
+_TOOLS_DIR = os.path.dirname(os.path.abspath(__file__))
+if _TOOLS_DIR not in sys.path:
+    sys.path.insert(0, _TOOLS_DIR)
+try:
+    from expanded_article_pools import EXPANDED_NAVER_ARTICLES, EXPANDED_NAVER_CURATED_TOPICS
+    NAVER_TOPIC_ARTICLES.update(EXPANDED_NAVER_ARTICLES)
+    NAVER_CURATED_TOPICS = EXPANDED_NAVER_CURATED_TOPICS + NAVER_CURATED_TOPICS
+except Exception:
+    pass
+
 BLOCKED_NAVER_KEYWORDS = {
     "은행나무", "반계리", "화재", "참사", "상어", "사토시", "노원구", "하림", "금양",
     "현대자동차", "브라이튼", "김천상무", "황희찬", "송강", "감우성", "오윤아", "김헌곤",
-    "한준수", "류현진", "스비톨리나", "본드걸", "아나운서", "전두환", "박진영", "신진서", "신진 서"
+    "한준수", "류현진", "스비톨리나", "본드걸", "아나운서", "전두환", "박진영", "신진서", "신진 서",
+    "해킹", "집회", "탄핵", "눈사태", "강추위", "한파", "폭설", "폭우", "태풍", "지진", "산불",
+    "감독", "선수", "의원", "대통령", "트럼프", "국회", "여당", "야당", "여권", "정치", "선거", "출마",
+    "법안", "서명", "관세청", "수사", "구속", "체포", "기소", "재판", "판결", "특검", "검찰", "경찰",
+    "논란", "해명", "근황", "휠체어", "사망", "별세", "사고", "폭행", "살인", "마약", "음주운전",
+    "갑질", "열애", "결혼", "이혼", "최시원", "조덕배", "김세진", "전쟁", "미사일", "수출통제",
+    "왜했나", "밉네요", "유감", "폭발", "붕괴", "배구", "축구", "야구", "농구", "연예", "아이돌", "배우"
 }
+
+def _is_noisy_news_headline(keyword, news_title=""):
+    """정치·범죄·재난·연예·스포츠 속보 및 말줄임/문장형 뉴스 조각 차단"""
+    kw = keyword.strip()
+    if not kw:
+        return True
+    if kw.startswith(("…", "...", "“", "\"", "'", "[")) or any(ch in kw for ch in ("!", "?", ",", "…")):
+        return True
+    if re.search(r'(?<![a-z])vs(?![a-z])', kw.lower()) or " 대 " in kw:
+        return True
+    combined = f"{kw} {news_title}"
+    if any(b in combined for b in BLOCKED_NAVER_KEYWORDS):
+        return True
+    return False
 
 def match_blog_theme(keyword, news_title=""):
     """
     트렌드 키워드 자체(keyword)가 품미인생 블로그 테마(자산, 건강, 음식, 취미, 인생2막)와
     정확히 연관성이 있는지 판별하고 매칭된 테마 정보를 반환.
-    - 뉴스 본문 내 우연한 단어 일치(예: 화재 뉴스에 음식 단어, 연예인 뉴스에 건강 단어)로 인한 오매칭을 원천 차단합니다.
+    - 정치·사건사고·재난·연예·스포츠 노이즈 및 동음이의어 오매칭을 원천 차단합니다.
     """
     kw_clean = keyword.strip()
     kw_low = kw_clean.lower()
 
-    if not kw_clean:
-        return None
-    if re.search(r'(?<![a-z])vs(?![a-z])', kw_low) or " 대 " in kw_clean:
-        return None
-    if any(b in kw_clean for b in BLOCKED_NAVER_KEYWORDS):
+    if _is_noisy_news_headline(kw_clean, news_title):
         return None
 
     for theme_key, theme_info in BLOG_THEMES.items():
@@ -1493,14 +1524,21 @@ def fetch_trending_keywords():
 
     return results
 
-def find_naver_topic_article(keyword):
+def find_naver_topic_article(keyword, news_title=""):
     """키워드에 해당하는 사전 교정·검증된 전문 원고(NAVER_TOPIC_ARTICLES)가 있으면 반환"""
     kw = keyword.strip()
+    if not kw or _is_noisy_news_headline(kw, news_title):
+        return None
     if kw in NAVER_TOPIC_ARTICLES:
         return NAVER_TOPIC_ARTICLES[kw]
+    kw_low = kw.lower()
     for k, v in NAVER_TOPIC_ARTICLES.items():
-        if k in kw or (len(kw) >= 2 and kw in k):
+        if k.lower() in kw_low or (len(kw) >= 3 and kw_low in k.lower()):
             return v
+        for alias in v.get("aliases", []):
+            a_low = alias.lower().strip()
+            if len(a_low) >= 2 and (a_low in kw_low or (len(kw) >= 3 and kw_low in a_low)):
+                return v
     return None
 
 def generate_blog_title_for_trend(keyword, news_title="", theme_info=None, rank=None):
@@ -1665,7 +1703,9 @@ def create_post(post_id, date_str, weekday_str, trend, theme_info=None, post_num
     tags_line = " ".join(f"#{tg}" for tg in dedup_tags)
 
     # 사전 교정·검증된 전문 원고(NAVER_TOPIC_ARTICLES)와 직접 부합하는 키워드인 경우 우선 사용
-    verified_art = find_naver_topic_article(kw)
+    verified_art = find_naver_topic_article(kw, news)
+    if verified_art and verified_art.get("tags"):
+        tags_line = " ".join(f"#{re.sub(r'[^0-9a-zA-Z가-힣]', '', tg)}" for tg in verified_art["tags"] if tg)
 
     if verified_art:
         title = verified_art["title"]
@@ -1740,9 +1780,18 @@ def create_post(post_id, date_str, weekday_str, trend, theme_info=None, post_num
     # 5대 자체 검증 (Self-Verification) 실행
     is_passed, v_report = verify_naver_blog_post(title, kw, md_content, theme_info)
     if not is_passed:
-        log(f"⚠️ 네이버 전문 검증 미통과 ({v_report['issues']}) -> 검증된 상록수 전문 풀 원고로 자동 교체합니다.")
-        fb_art = list(NAVER_TOPIC_ARTICLES.values())[post_num % len(NAVER_TOPIC_ARTICLES)]
+        log(f"⚠️ 네이버 전문 검증 미통과 ({v_report['issues']}) -> 미발행 검증 전문 원고 풀로 자동 교체합니다.")
+        cur_sigs = get_existing_naver_signatures(exclude_date=date_str if force else None)
+        fb_art = None
+        for _k, _v in NAVER_TOPIC_ARTICLES.items():
+            if _v["title"] not in cur_sigs["titles"]:
+                fb_art = _v
+                break
+        if not fb_art:
+            fb_art = list(NAVER_TOPIC_ARTICLES.values())[post_num % len(NAVER_TOPIC_ARTICLES)]
         title = fb_art["title"]
+        if fb_art.get("tags"):
+            tags_line = " ".join(f"#{re.sub(r'[^0-9a-zA-Z가-힣]', '', tg)}" for tg in fb_art["tags"] if tg)
         md_content = f"# {title}\n\n{fb_art['body'].strip()}\n\n{tags_line}\n"
         is_passed, v_report = verify_naver_blog_post(title, kw, md_content, theme_info)
 
@@ -3740,20 +3789,26 @@ def run_batch(target_date=None, force=False, naver_only=False, target_count=None
     selected_kws = set()
     selected_titles = set()
 
-    # 2. 실시간 트렌드 중 블로그 테마(노후자산·건강·식품·취미·인생2막·테크)와 일치하는 키워드만 엄선 선별
+    # 2. 실시간 트렌드 중 블로그 테마와 일치하고 검증된 전문 원고(NAVER_TOPIC_ARTICLES)가 매칭되는 키워드만 엄선
+    trend_matched_count = 0
     for t in trends:
         kw = t["keyword"].strip()
         kw_low = kw.lower()
-        theme_info = t.get("theme") or match_blog_theme(kw, t.get("news", ""))
-        
-        # 무관한 실시간 키워드(스포츠/연예/단순 사건사고 등)는 품질 보호를 위해 배제
+        news_str = t.get("news", "")
+        theme_info = match_blog_theme(kw, news_str)
+
+        # 무관한 실시간 키워드(정치/스포츠/연예/재난/동음이의어)는 품질 보호를 위해 배제
         if not theme_info:
             continue
-            
-        rec_title = t.get("recommended_title") or generate_blog_title_for_trend(kw, t.get("news", ""), theme_info, rank=t.get("rank"))
+
+        verified_art = find_naver_topic_article(kw, news_str)
+        if not verified_art:
+            continue
+
+        rec_title = verified_art["title"]
         t["recommended_title"] = rec_title
         t["theme"] = theme_info
-        
+
         if rec_title in existing_sigs["titles"] or kw_low in existing_sigs["keywords"]:
             continue
         if kw_low in selected_kws or rec_title in selected_titles:
@@ -3764,19 +3819,36 @@ def run_batch(target_date=None, force=False, naver_only=False, target_count=None
         selected_titles.add(rec_title)
         existing_sigs["titles"].add(rec_title)
         existing_sigs["keywords"].add(kw_low)
-        log(f"⭐ [트렌드 연관 글] #{t.get('rank')}위 [{kw}] ({theme_info['theme_name']}) -> '{rec_title}'")
+        trend_matched_count += 1
+        log(f"⭐ [트렌드 전문 매칭] #{t.get('rank')}위 [{kw}] ({theme_info['theme_name']}) -> '{rec_title}'")
         if len(selected_items) >= TARGET_MIN_POSTS:
             break
 
-    # 4. [사용자 지침 3 - 큐레이티드 풀 1차 미작성 보충]
+    # 3. [검증 전문 원고 풀 미발행 보충] 껍데기 상투어 없이 검증 완료된 미발행 상록수 원고로 목표 편수 채우기
     if len(selected_items) < TARGET_MIN_POSTS:
         for cur in NAVER_CURATED_TOPICS:
             kw = cur["keyword"].strip()
             kw_low = kw.lower()
+            verified_art = find_naver_topic_article(kw, cur["news_title"])
+            if not verified_art:
+                continue
             theme_info = match_blog_theme(kw, cur["news_title"])
             if not theme_info:
-                continue
-            rec_title = generate_blog_title_for_trend(kw, cur["news_title"], theme_info)
+                theme_info = {
+                    "theme_key": "finance",
+                    "theme_name": BLOG_THEMES["finance"]["name"],
+                    "category": BLOG_THEMES["finance"]["category"],
+                    "matched_keyword": kw,
+                    "keywords": BLOG_THEMES["finance"]["keywords"],
+                    "lead": BLOG_THEMES["finance"]["lead"],
+                    "p1_title": BLOG_THEMES["finance"]["p1_title"],
+                    "p1_desc": BLOG_THEMES["finance"]["p1_desc"],
+                    "p2_title": BLOG_THEMES["finance"]["p2_title"],
+                    "p2_desc": BLOG_THEMES["finance"]["p2_desc"],
+                    "p3_title": BLOG_THEMES["finance"]["p3_title"],
+                    "p3_desc": BLOG_THEMES["finance"]["p3_desc"],
+                }
+            rec_title = verified_art["title"]
             if rec_title in existing_sigs["titles"] or kw_low in existing_sigs["keywords"]:
                 continue
             if kw_low in selected_kws or rec_title in selected_titles:
@@ -3792,7 +3864,9 @@ def run_batch(target_date=None, force=False, naver_only=False, target_count=None
             selected_items.append((t_obj, theme_info, "CURATED_EXPANSION"))
             selected_kws.add(kw_low)
             selected_titles.add(rec_title)
-            log(f"📚 [글 수 확대 보강] 큐레이티드 테마 [{kw}] ({theme_info['theme_name']}) -> '{rec_title}'")
+            existing_sigs["titles"].add(rec_title)
+            existing_sigs["keywords"].add(kw_low)
+            log(f"📚 [상록수 전문 원고 보강] [{kw}] ({theme_info['theme_name']}) -> '{rec_title}'")
             if len(selected_items) >= TARGET_MIN_POSTS:
                 break
 
@@ -3802,7 +3876,7 @@ def run_batch(target_date=None, force=False, naver_only=False, target_count=None
         create_post(post_id, today_str, weekday_str, t_item, theme_info=th_info, post_num=idx, force=force)
         created_count += 1
 
-    log(f"📝 오늘 작성된 네이버 블로그 포스팅: 총 {created_count}편 (Top 3 무조건 3편 + 주제 연관 및 보강 {created_count - 3}편)")
+    log(f"📝 오늘 작성된 네이버 블로그 포스팅: 총 {created_count}편 (트렌드 매칭 {trend_matched_count}편 + 검증 상록수 원고 {created_count - trend_matched_count}편)")
 
     # 4. 전체 포스트 스캔 및 블로그 대시보드 갱신
     posts = scan_all_posts()

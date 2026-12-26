@@ -2600,6 +2600,16 @@ ISA 계좌의 강력한 절세 혜택을 일반 증권 계좌와 비교한 표�
     }
 ]
 
+# 2026 확충 티스토리 상록수 원고 풀(28개 신규 주제) 자동 병합
+_TISTORY_TOOLS_DIR = os.path.dirname(os.path.abspath(__file__))
+if _TISTORY_TOOLS_DIR not in sys.path:
+    sys.path.insert(0, _TISTORY_TOOLS_DIR)
+try:
+    from expanded_article_pools import EXPANDED_TISTORY_POOL
+    TISTORY_EVERGREEN_POOL.extend(EXPANDED_TISTORY_POOL)
+except Exception:
+    pass
+
 def log(msg):
     now_str = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     formatted = f"[{now_str}] {msg}"
@@ -2688,14 +2698,49 @@ def match_keyword_safely(ck, target_text):
         return bool(re.search(r'(?<![a-z0-9])' + re.escape(ck_low) + r'(?![a-z0-9])', target_text))
     return ck_low in target_text
 
+BLOCKED_TISTORY_NOISE = {
+    "탄핵", "여권", "야당", "여당", "집회", "트럼프", "수출통제", "대통령", "국회", "의원",
+    "해킹", "수사", "구속", "체포", "기소", "재판", "특검", "검찰", "경찰", "논란", "해명",
+    "눈사태", "강추위", "한파", "폭설", "화재", "참사", "사고", "사망", "별세", "폭행", "살인",
+    "감독", "선수", "배구", "축구", "야구", "농구", "열애", "이혼", "갑질", "근황", "전쟁", "미사일"
+}
+
+def _is_noisy_tistory_trend(keyword, news_title=""):
+    kw = keyword.strip()
+    if not kw:
+        return True
+    if kw.startswith(("…", "...", "“", "\"", "'", "[")) or any(ch in kw for ch in ("!", "?", ",", "…")):
+        return True
+    if re.search(r'(?<![a-z])vs(?![a-z])', kw.lower()) or " 대 " in kw:
+        return True
+    combined = f"{kw} {news_title}"
+    return any(b in combined for b in BLOCKED_TISTORY_NOISE)
+
 def evaluate_trend_for_tistory(keyword, news_title="", existing_sigs=None, rank=None):
     """
     실시간 검색어를 분석하여:
-    - [규칙 1] 상위 3개(1위, 2위, 3위)는 무조건 티스토리 발행 대상(is_selected=True)으로 선정합니다.
-    - [규칙 2] 4~10위는 티스토리 카테고리/상록수 풀과 연관이 있는 키워드만 선별 발행합니다.
+    - 정치·사건사고·연예·스포츠 속보 및 말줄임 뉴스 조각은 보류 처리합니다.
+    - 상록수 전문 풀 또는 블로그 핵심 카테고리와 정확히 일치하는 주제만 선별합니다.
     """
     kw = keyword.strip()
     kw_lower = kw.lower()
+
+    if _is_noisy_tistory_trend(kw, news_title):
+        sc = {"trend": 3, "intent": 1, "gap": 1, "capability": 1, "evergreen": 1}
+        return {
+            "is_selected": False,
+            "cat_key": "none",
+            "cat_name": "단기 이슈 (상록수 주제로 대체)",
+            "cat_ratio": "-",
+            "matched_keyword": "-",
+            "scores": sc,
+            "total_score": 28,
+            "rec_level": "낮음 (노이즈 차단)",
+            "search_question": f"단기 시사·사건 이슈('{kw}') → 상록수 전문 원고로 대체",
+            "title_candidates": [f"[제외] '{kw}'"],
+            "final_title": f"[보류] '{kw}' — 단기 이슈성 검색어",
+            "official_refs": []
+        }
 
     # 상록수 풀(TISTORY_EVERGREEN_POOL)에 전용 원고가 있는 키워드인지 우선 확인
     for pool_item in TISTORY_EVERGREEN_POOL:
@@ -5393,9 +5438,11 @@ def run_tistory_batch(target_date=None, force=False, target_count=None):
     selected_titles = set()
     selected_kws = set()
 
-    # 1. 실시간 트렌드 중 카테고리 적합성 및 검색 가치가 검증된 주제만 엄선 (무관한 연예/스포츠 Top 3 강제 작성 배제)
+    # 1. 실시간 트렌드 중 상록수 전용 전문 원고(custom_body_sections)가 직접 매칭되고 미발행인 주제만 선별
     for t in evaluated_trends:
         if not t["eval"]["is_selected"]:
+            continue
+        if not t["eval"].get("custom_body_sections"):
             continue
         p_title = t["eval"]["final_title"]
         p_kw = t["keyword"].strip().lower()
@@ -5407,7 +5454,7 @@ def run_tistory_batch(target_date=None, force=False, target_count=None):
         selected_items.append(t)
         selected_titles.add(p_title)
         selected_kws.add(p_kw)
-        log(f"⭐ [티스토리 트렌드 연관 글] #{t.get('rank')}위 [{t['keyword']}] ({t['eval']['cat_name']}) -> '{p_title}'")
+        log(f"⭐ [티스토리 트렌드 전문 매칭] #{t.get('rank')}위 [{t['keyword']}] ({t['eval']['cat_name']}) -> '{p_title}'")
         if len(selected_items) >= TARGET_MIN_POSTS:
             break
 
